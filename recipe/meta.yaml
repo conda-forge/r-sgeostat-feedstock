@@ -3,7 +3,7 @@
 
 package:
   name: r-sgeostat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6b930d09901be3a80368b3b23127b4bd15565a4834a851100cfb2e34a5b809c7
 
 build:
-  number: 1010
+  number: 1011
   rpaths:
     - lib/R/lib/
     - lib/
